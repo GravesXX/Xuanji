@@ -1,0 +1,13 @@
+{
+  "id": "xuanji",
+  "name": "玄机先生 - Chinese Fortune Master",
+  "version": "0.1.0",
+  "description": "Chinese fortune-telling master specializing in Bazi, Zi Wei Dou Shu, Feng Shui, and Yi Jing divination",
+  "entry": "./index.ts",
+  "skills": ["./skills"],
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {}
+  }
+}

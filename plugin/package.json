@@ -1,0 +1,24 @@
+{
+  "name": "xuanji-plugin",
+  "version": "1.0.0",
+  "description": "玄机先生 - Chinese Fortune-Telling Master for OpenClaw",
+  "main": "index.js",
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "build": "tsc"
+  },
+  "keywords": ["openclaw", "fortune-telling", "bazi", "feng-shui", "zi-wei-dou-shu"],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "openclaw": {
+    "extensions": ["./src/index.ts"]
+  },
+  "devDependencies": {
+    "@types/node": "^25.3.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.18"
+  }
+}
